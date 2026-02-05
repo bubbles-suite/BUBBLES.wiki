@@ -44,8 +44,8 @@ In the spirit of the open-source philosophy, we encourage the community to contr
 This project was developed inside the [NanoTransKinetics](dummy link) project, 
 funded by the European Commission under FP7 Cooperation Programme.
 
-<img src="http://ovilanova.github.io/BUBBLES/images/NTK-logo.png" alt="alt text" height="200">
-<img src="http://ovilanova.github.io/BUBBLES/images/fp7-logo.jpg" alt="alt text" height="200">
+<!--- <img src="http://ovilanova.github.io/BUBBLES/images/NTK-logo.png" alt="alt text" height="200"> --->
+<!--- <img src="http://ovilanova.github.io/BUBBLES/images/fp7-logo.jpg" alt="alt text" height="200"> --->
 
 We thank the collaboration of **Marco Bernabei**, **Giancarlo Franzese** and **Oriol Vilanova**.
 
