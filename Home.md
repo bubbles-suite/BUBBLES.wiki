@@ -14,10 +14,12 @@ Documentation
 2. [[Getting Started|Getting started]]
 
  2.1 [[BUBBLES source code contents|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#21-bubbles-source-code-contents]]   
- 2.2 [[Building BUBBLES|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#22-building-bubbles]]  
- 2.3 [[Running BUBBLES|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#23-running-bubbles]]   
- 2.4 [[Command-line options|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#24-command-line-options]]   
- 2.5 [[Screen output|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#25-screen-output]]   
+ 2.2 [[Installing CUDA|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#22-installing-cuda]]   
+ 2.3 [[Building BUBBLES|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#23-building-bubbles]]   
+ 2.4 [[Creating the initial configuration of a simulation|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#24-creating-the-initial-configuration-of-a-simulation]]   
+ 2.5 [[Running BUBBLES|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#25-running-bubbles]]   
+ 2.6 [[Command-line options|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#26-command-line-options]]   
+ 2.7 [[Screen output|https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#27-screen-output]]
 
 
 3. [[File and Folder structure|File and Folder structure]]
