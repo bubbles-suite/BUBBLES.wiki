@@ -12,7 +12,7 @@ The [Information for developers](https://github.com/bubbles-suite/BUBBLES/wiki/I
 operation of the code.
 
 
-##  2.2. Installign CUDA
+##  2.2. Installing CUDA
 
 First check that the system is running a CUDA-enabled device: 
 https://developer.nvidia.com/cuda-gpus. In UNIX-like environments 
