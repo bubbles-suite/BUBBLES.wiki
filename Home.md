@@ -24,9 +24,9 @@ Documentation
 
 3. [[File and Folder structure|File and Folder structure]]
 
- 3.1 [[Input files and scripts|https://github.com/bubbles-suite/BUBBLES/wiki/File-and-Folder-structure#31-input-files-and-scripts]]
- 3.2 [[Output files|https://github.com/bubbles-suite/BUBBLES/wiki/File-and-Folder-structure#32-output-files]]
- 3.3 [[Source Code|https://github.com/bubbles-suite/BUBBLES/wiki/File-and-Folder-structure#33-source-code]]
+ 3.1 [[Input files and scripts|https://github.com/bubbles-suite/BUBBLES/wiki/File-and-Folder-structure#31-input-files-and-scripts]]   
+ 3.2 [[Output files|https://github.com/bubbles-suite/BUBBLES/wiki/File-and-Folder-structure#32-output-files]]   
+ 3.3 [[Source Code|https://github.com/bubbles-suite/BUBBLES/wiki/File-and-Folder-structure#33-source-code]]   
 
 4. [[How-to's|How-to's]]
  
