@@ -8,7 +8,7 @@ The major part of the source code of this project is written in the [CUDA-C](htt
 ![](https://github.com/bubbles-suite/BUBBLES/blob/master/Utils/FileTree.png)
 
 
-The [Information for developers](https://github.com/bubbles-suite/BUBBLES-test/wiki/Information-for-developers#8-information-for-developers) section contains a detailed description on the structure and 
+The [Information for developers](https://github.com/bubbles-suite/BUBBLES/wiki/Information-for-developers#8-information-for-developers) section contains a detailed description on the structure and 
 operation of the code.
 
 
@@ -50,7 +50,7 @@ In case that the compilation ends succesfully, a binary with the name
 
 ## 2.4. Creating the initial configuration of a simulation
 
-[Edit](https://github.com/bubbles-suite/BUBBLES-test/wiki/How-to%27s#41-configuring-the-simulation-box) the simulation box script generator **genConfig.py** and run it:   
+[Edit](https://github.com/bubbles-suite/BUBBLES/wiki/How-to%27s#41-configuring-the-simulation-box) the simulation box script generator **genConfig.py** and run it:   
 `  $ ./genConfig.py`   
 or alternatively:   
 `  $ python genConfig.py`
@@ -59,7 +59,7 @@ This creates the file **config/init.dat** which is an input of the simulation.
 
 ## 2.5. Running BUBBLES
 
-[Edit](https://github.com/bubbles-suite/BUBBLES-test/wiki/How-to%27s#42-setting-the-parameters-of-a-simulation) the simulation setup file **setup.dat**.
+[Edit](https://github.com/bubbles-suite/BUBBLES/wiki/How-to%27s#42-setting-the-parameters-of-a-simulation) the simulation setup file **setup.dat**.
 Run the executable followed by the configuration data file:   
 `  $ ./mdgpu_np setup.dat`
 
