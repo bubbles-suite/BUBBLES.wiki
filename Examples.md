@@ -10,7 +10,7 @@ To run this example, from the main directory, copy the setup files located in Ex
 `$ cp Examples/Example1/genConfig.py .`   
 `$ cp Examples/Example1/setup.dat .`
 
-After this, [follow the steps](https://github.com/bubbles-suite/BUBBLES-test/wiki/Getting-started#25-running-bubbles), starting from point 2.4, to run a simulation.
+After this, [follow the steps](https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#25-running-bubbles), starting from point 2.4, to run a simulation.
 
 In order to visualize the results, there are some gnuplot scripts inside the Example1 directory.
 Copy these scripts back to the main directory and execute them to generate the figures:   
@@ -51,7 +51,7 @@ Alternatively, initialize a new VMD session and load the script from the menu `V
 
 The [second example](https://github.com/bubbles-suite/BUBBLES/tree/master/Examples/Example2) is a simulation of a system containing a NP with a radius of 50 nm at low concentration, in a solution of two kinds of proteins: a high-affinity protein and a low-affinity protein at the same concentration. All the remaining properties of the NP and the proteins are detailed in the file [genConfig.py](https://github.com/bubbles-suite/BUBBLES/blob/master/Examples/Example2/genConfig.py) of this example.
 
-Now, [follow the same procedure](https://github.com/bubbles-suite/BUBBLES-test/wiki/Examples#51-running-a-simulation-with-one-kind-of-proteins) as in Example1 to copy the setup scripts and generate the initial 
+Now, [follow the same procedure](https://github.com/bubbles-suite/BUBBLES/wiki/Examples#51-running-a-simulation-with-one-kind-of-proteins) as in Example1 to copy the setup scripts and generate the initial 
 configuration of this example, and run the simulation.
 
 There is also a set of gnuplot scripts inside the Example2 directory to generate the EPS figures to visualize the results, once the simulation ends. The generated figures should be similar to the following ones:
