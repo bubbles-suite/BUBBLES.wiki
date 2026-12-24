@@ -10,7 +10,7 @@ To run this example, from the main directory, copy the setup files located in Ex
 `$ cp Examples/Example1/genConfig.py .`   
 `$ cp Examples/Example1/setup.dat .`
 
-After this, [follow the steps](https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#25-running-bubbles), starting from point 2.4, to run a simulation.
+After this, [follow the steps](https://github.com/bubbles-suite/BUBBLES/wiki/Getting-started#25-running-bubbles), starting from point 2.5, to run a simulation.
 
 In order to visualize the results, there are some gnuplot scripts inside the Example1 directory.
 Copy these scripts back to the main directory and execute them to generate the figures:   
